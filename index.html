@@ -60,6 +60,7 @@
         background:var(--ink); border:2px solid var(--gold);
       }
       .wordmark em{font-style:normal; color:var(--gold-text)}
+      .wordmark .wm-gap{display:inline-block; width:.11em; letter-spacing:0}
       nav.main-nav{display:flex; gap:4px; align-items:center}
       nav.main-nav a{
         text-decoration:none; font-size:.93rem; font-weight:500; color:var(--muted);
@@ -321,7 +322,7 @@
   <body>
     <header>
       <div class="wrap header-in">
-        <a class="wordmark" href="#top" aria-label="Aether Studios — home"><span class="mark" aria-hidden="true"></span>AETHER&nbsp;<em>STUDIOS</em></a>
+        <a class="wordmark" href="#top" aria-label="Aether Studios — home"><span class="mark" aria-hidden="true"></span><span class="wm-text">AETHER<span class="wm-gap" aria-hidden="true"></span><em>STUDIOS</em></span></a>
         <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
         <nav class="main-nav" id="mainNav" aria-label="Main">
           <a href="#games">Games</a>
